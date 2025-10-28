@@ -1,0 +1,19 @@
+@use 'sass:math';
+
+// px / rem converter : function returns px vaues in rem
+@function px-to-rem($px, $base: 16) {
+  @return math.div($px, $base) * 1rem;
+}
+
+@mixin respond-to($breakpoint) {
+  @if ($breakpoint == tablet) {
+    @media (min-width:px-to-rem(768)) {
+      @content;
+    }
+  }
+  @else if ($breakpoint == desktop) {
+    @media (min-width:px-to-rem(1024)) {
+      @content;
+    }
+  }
+}
