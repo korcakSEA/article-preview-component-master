@@ -30,7 +30,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: (https://github.com/korcakSEA/article-preview-component-master.git)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: (https://korcaksea.github.io/article-preview-component-master/)
 
 ## My process
 
@@ -44,7 +44,7 @@ Users should be able to:
 
 ### What I learned
 
-in this prokject my major learnings is coding the popover menu.
+In this project my major learnings is coding the popover menu.
 
 you can check the code snippets, see below:
 
